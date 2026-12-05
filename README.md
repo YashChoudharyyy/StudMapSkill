@@ -2,7 +2,7 @@
 
 A Codex skill for designing, building, and inspecting studded voxel environments in Roblox Studio and Luau. It covers everything from a reusable fence bay or shop stall to a canal, biome, or landmark.
 
-![Fairy Sanctum showing the stepped arch, inset studs, planters and grounded platform](roblox-stud-builds/assets/atlas/22-fairy-sanctum/03-landmark-front.jpg)
+![Studded fantasy arch with stepped trim, planters and a grounded platform](roblox-stud-builds/assets/atlas/22-fairy-sanctum/03-landmark-front.jpg)
 
 ## Install in Codex
 
@@ -34,7 +34,7 @@ check the approach, rear, and corners in Studio.
 
 ## What’s inside
 
-- **258 Roblox Studio screenshots** from Skip Stone For Baddies, including 248 newer captures across all 23 zones and the hub. Compare approaches, façades, rear views and close-ups of roof returns, rail joints, trim, mechanisms, foliage and terrain.
+- **258 Roblox Studio screenshots** covering terrain, landmarks, hub fixtures and props across 23 themed zones and a hub. Compare approaches, façades, rear views and close-ups of roof returns, rail joints, trim, mechanisms, foliage and terrain.
 - **Construction and kit guides** for choosing pivots and snaps, laying out openings, reusing structural bays, planning prop variations and scaling a build.
 - **Resurface Universal instructions** for the Studio plugin and Luau MaterialVariants, with notes on tiling, asset transfer and lighting.
 - **Build QA** for gaps, z-fighting, clipping, collision, gameplay clearance and readability at different camera distances.

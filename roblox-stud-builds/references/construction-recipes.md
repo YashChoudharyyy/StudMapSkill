@@ -1,6 +1,6 @@
 # Construction recipes from the map
 
-Use the [atlas](visual-references.md) to see these ideas at three scales. The screenshot map is **Skip Stone For Baddies**. Its terrain dimensions, palettes and styling are examples. Measure the destination place before carrying over sizes. The published-looking viewport shots capture the edit model, including the current winter dressing.
+Use the [atlas](visual-references.md) to compare the same techniques at map, building, and joint scale. The terrain dimensions, palettes, and seasonal details illustrate different approaches. Measure your own place before choosing dimensions.
 
 ## Terrain and placement
 
@@ -9,7 +9,7 @@ Use the [atlas](visual-references.md) to see these ideas at three scales. The sc
 | Canal or riverside | Lay out water, playable shore, main retaining wall, upper ledges, grass caps and far wall as a common profile. Extrude the same datums along the route. Add plant bands and zone transitions after the section is sound. | A clean continuous shoreline and the dark riser behind each projecting cap make height readable. The map uses a rhythmic outline of full-width caps plus patchy hanging blocks. Keep small edge irregularities outside the movement line. |
 | Upper terrace landmark | Start with a solid, grounded landing. Seat the foundation on it, align the landmark's main elevation toward the play line, then plant around its back corners. | Across the water, use roof, tower, gate or a bright accent to distinguish the landmark. Low items near its feet establish depth without blocking the outline. |
 | Biome transition | Carry the existing route and cap elevations across the join. Switch the main land and water palettes across one visible boundary. Reuse the route grammar and change the regional props. | Use the far shot to check silhouette and palette. Use the close shot to confirm the bank and water meet, and the marker follows all the relevant physical planes. |
-| Water edge and underneath | Keep the surface, side lining and floor independently inspectable. Use a darker lining at swim depth where the game exposes it. Mount rocks and foliage to the correct level. | Inspect from near the waterline and from below where supported. The live reference has a 40-stud water slab and a floor near Y = -30. Those are measured examples. Set depth and clearance from the destination game's movement. |
+| Water edge and underneath | Keep the surface, side lining and floor independently inspectable. Use a darker lining at swim depth where the game exposes it. Mount rocks and foliage to the correct level. | Inspect from near the waterline and from below where supported. One reference section has a 40-stud-wide water slab and a floor about 30 studs below the surface. Set depth and clearance from the destination game's movement. |
 
 ## Architecture
 
@@ -44,7 +44,7 @@ If a single joint still reads wrong, isolate it in Studio and examine its side p
 
 ## Measured construction examples
 
-The following dimensions were read from the open map in Studio. Treat them as working examples tied to a roughly avatar-scale hub.
+These dimensions come from the reference assemblies in Studio. Treat them as working examples for an avatar-scale hub.
 
 | Assembly | Measured example | Transfer the method |
 |---|---|---|

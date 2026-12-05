@@ -1,6 +1,6 @@
 # Visual reference atlas
 
-Browse [the illustrated gallery](visual-atlas.html) to scan all 248 new captures, or pick one of the following pages for direct full-size images grouped by build and detail. These are live **Roblox Studio Edit viewport screenshots** from the winter-dressed Skip Stone For Baddies map. The gallery, images and guides are packaged together and work offline.
+Browse [the illustrated gallery](visual-atlas.html) for 248 close and wide views, or open the pages below for full-size images grouped by build. The images are **Roblox Studio Edit viewport screenshots**. The gallery and guides work offline.
 
 | Area | Captures | What to open it for |
 |---|---:|---|
@@ -21,7 +21,7 @@ Most zone sets include the canal approach, bank cross-section, primary façade, 
 
 ## Original reference set
 
-These ten earlier screenshots remain available. They show the prior map dressing and supplement the newer map survey.
+Ten additional screenshots cover terrain, foliage, stalls, pens and close-ups of several landmarks.
 
 - [Hub and plots overview](../assets/reference/game-hub-overview.jpg)
 - [Pen next to shop](../assets/reference/game-pen-and-stall.jpg)
