@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Stud Builds"
+  short_description: "Build and inspect detailed Roblox stud kits"
+  default_prompt: "Use $roblox-stud-builds to create a detailed studded Roblox build with reusable kit pieces and clean joins."
